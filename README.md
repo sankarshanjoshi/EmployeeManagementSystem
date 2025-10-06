@@ -1,6 +1,6 @@
 # 🏢 Employee Management System (EMS)
 
-[Features](#-features) • [Installation](#-installation-guide) • [Usage](#-usage) • [API Docs](#-api-documentation) • [Screenshots](#-screenshots)
+[Features](#-features) • [Installation](#-installation-guide) • [Usage](#-usage) • [Screenshots](#-screenshots)
 ---
 
 ## 📋 Table of Contents
@@ -13,12 +13,6 @@
 - [Tech Stack](#-tech-stack)
 - [Project Architecture](#-project-architecture)
 - [Installation Guide](#-installation-guide)
-- [Usage](#-usage)
-- [API Documentation](#-api-documentation)
-- [Database Schema](#-database-schema)
-- [Screenshots](#-screenshots)
-- [Future Enhancements](#-future-enhancements)
-- [Contributing](#-contributing)
 
 ---
 
@@ -137,6 +131,23 @@ After successfully implementing the basic CRUD operations, the project was exten
 - ✅ Department-wise breakdowns
 - ✅ Upcoming leave calendar
 
+---
+## Screenshot
+- ADMIN PAGES
+<img width="1897" height="868" alt="image" src="https://github.com/user-attachments/assets/0d4f22df-c315-438b-8eda-458009be7461" />
+<img width="1919" height="865" alt="image" src="https://github.com/user-attachments/assets/10fdf8b0-4949-4617-bada-cbd28f9296f4" />
+<img width="1901" height="867" alt="image" src="https://github.com/user-attachments/assets/6ff9dc45-aee0-4023-8319-4ad91693f28c" />
+
+- EMPLOYEE PAGES
+<img width="1895" height="865" alt="image" src="https://github.com/user-attachments/assets/b791b531-813a-456d-8a44-da40ffd9d743" />
+<img width="1905" height="867" alt="image" src="https://github.com/user-attachments/assets/f8444181-a98c-4042-b134-63a96efec23a" />
+<img width="1681" height="863" alt="image" src="https://github.com/user-attachments/assets/10f475af-8fd9-4e92-a8c7-c800006a0de6" />
+<img width="1918" height="862" alt="image" src="https://github.com/user-attachments/assets/0d6d8678-b747-467b-ba37-f41f5ae08186" />
+- FROMS
+<img width="632" height="657" alt="image" src="https://github.com/user-attachments/assets/5a952401-3598-4f44-ab45-ffdad9bf6fc0" />
+<img width="625" height="548" alt="image" src="https://github.com/user-attachments/assets/2324f650-a767-4b39-83b8-cb585b0794af" />
+
+  
 ---
 
 ## ✨ Features
